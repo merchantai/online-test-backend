@@ -1,0 +1,31 @@
+{
+  "clients": {
+    "client1": {
+      "id": "client1",
+      "name": "Clinet Name",
+      "address": "client addtess",
+      "logo": "<image.url>",
+      "username": "client User",
+      "password": "password",
+      "tests": {
+        "test1": {
+          "id": "test1",
+          "name": "Math Test",
+          "clientId": "client1",
+          "duration": 60,
+          "totalMarks": 100,
+          "instructions": ["inst1", "inst2", "inst3"],
+          "random": true,
+          "questions": [
+            { "id": 1, "q": "2+2=?", "options": ["3", "4", "5"], "image": "image.url", "answer": "4", "weight": 1, "negative": -1, "random": true },
+            { "id": 2, "q": "2+2=?", "options": ["3", "4", "5"], "image": "image.url", "answer": "4", "weight": 1, "negative": 0, "random": true }
+          ],
+          "students": {
+            "student1": { "username": "student1", "password": "xyz456", "name": "student name", "testStartedIso": "...", "testCompletedIso": ",,,", "score": 85, "answers": [ {"qid": 1, "selected": "3", "iscorrect": false}, {"qid": 4, "selected": "4", "iscorrect": true}] },
+            "student2": { "username": "student2", "password": "xyz457", "name": "student name", "testStartedIso": "...", "testCompletedIso": ",,,", "score": 85, "answers": [ {"qid": 1, "selected": "3", "iscorrect": false}, {"qid": 4, "selected": "4", "iscorrect": true}] }
+          }
+        }
+      }
+    }
+  }
+}
